@@ -1,0 +1,7 @@
+# Dados (o CSV do PaySim é grande demais para o Git)
+data/
+*.csv
+
+# Segredos
+.env
+*.pem
